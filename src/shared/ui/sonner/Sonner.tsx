@@ -40,7 +40,7 @@ const Toaster = ({ ...props }: ToasterProps) => {
           toast:
             'cn-toast relative w-max! min-w-[19.6rem] pl-24! py-16! pr-48! rounded-6 gap-8',
           title:
-            'text-(length:--text-label-md)! lending-(--leading-label-md) font-normal',
+            'text-(length:--text-label-md)! leading-(--leading-label-md)! font-normal',
           closeButton:
             'bg-transparent! border-0! [--toast-close-button-start:auto] [--toast-close-button-end:16px] [--toast-close-button-transform:translateY(-50%)] top-[50%]!',
         },
